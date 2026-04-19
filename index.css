@@ -1,0 +1,126 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Background */
+body {
+  background: #e8e6e3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Calculator Body */
+.calculator {
+  background: #f4efe8;
+  padding: 25px;
+  border-radius: 30px;
+
+  box-shadow:
+    20px 20px 40px rgba(0,0,0,0.2),
+    -10px -10px 20px rgba(255,255,255,0.7);
+}
+
+/* Display */
+.display {
+  margin-bottom: 20px;
+}
+
+/* Screen (black LED style) */
+.display input {
+  width: 100%;
+  height: 65px;
+  border-radius: 14px;
+  border: none;
+  padding: 12px;
+  font-size: 22px;
+  text-align: right;
+
+  background: #0f1111;
+  color: #9effa1;
+  font-family: 'Courier New', monospace;
+
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+}
+
+/* Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(5, 65px);
+  gap: 14px;
+}
+
+/* Base Button */
+.btn {
+  height: 60px;
+  border-radius: 16px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+
+  background: #f7f4ef;
+
+  box-shadow:
+    6px 6px 12px rgba(0,0,0,0.25),
+    -4px -4px 8px rgba(255,255,255,0.8);
+
+  transition: all 0.15s ease;
+}
+
+/* Press Effect (3D click) */
+.btn:active {
+  transform: translateY(4px);
+  box-shadow:
+    inset 4px 4px 8px rgba(0,0,0,0.25);
+}
+
+/* 🎨 Colorful number keys (like image) */
+.btn:nth-child(6) { background: linear-gradient(145deg, #7fd6ff, #4fb3e6); } /* 7 */
+.btn:nth-child(7) { background: linear-gradient(145deg, #ffd6f5, #f0a6d6); } /* 8 */
+.btn:nth-child(8) { background: linear-gradient(145deg, #e3d0ff, #bfa6e8); } /* 9 */
+
+.btn:nth-child(11) { background: linear-gradient(145deg, #b9fbc0, #7edc8c); } /* 4 */
+.btn:nth-child(12) { background: linear-gradient(145deg, #caffbf, #90e39a); } /* 5 */
+.btn:nth-child(13) { background: linear-gradient(145deg, #fdffb6, #e6e06f); } /* 6 */
+
+.btn:nth-child(16) { background: linear-gradient(145deg, #fff3b0, #f3d66b); } /* 1 */
+.btn:nth-child(17) { background: linear-gradient(145deg, #ffd6a5, #f5a96c); } /* 2 */
+.btn:nth-child(18) { background: linear-gradient(145deg, #ffadad, #e76f6f); } /* 3 */
+
+/* Operators */
+.operator {
+  background: #e0e0e0;
+  font-weight: bold;
+}
+
+/* Function buttons */
+.function {
+  background: #ddd;
+  font-size: 12px;
+}
+
+/* Clear */
+.clear {
+  background: #5fb89c;
+  color: white;
+  font-weight: bold;
+}
+
+/* Equals (big vertical button) */
+.equals {
+  background: #6ed3cf;
+  grid-row: span 2;
+  height: 130px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Zero wide */
+.zero {
+  grid-column: span 2;
+}
